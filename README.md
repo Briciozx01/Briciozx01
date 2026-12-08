@@ -3,7 +3,7 @@
 **R&D Technician & Mechanical Designer | Mechanical Engineering Undergraduate**  
 Vitória, ES, Brazil
 
-[LinkedIn](https://www.linkedin.com/in/engfabianoboliveira) · [ORCID](https://orcid.org/0009-0000-0108-5622) · [Currículo Lattes](http://lattes.cnpq.br/1044355808937500)
+[Website](https://engfboliveira.github.io) · [LinkedIn](https://www.linkedin.com/in/engfabianoboliveira) · [ORCID](https://orcid.org/0009-0000-0108-5622) · [Currículo Lattes](http://lattes.cnpq.br/1044355808937500)
 
 ---
 
